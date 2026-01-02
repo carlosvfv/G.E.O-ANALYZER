@@ -1,0 +1,94 @@
+{
+  "slogan": "Ultraljudet som talar enkelt: om barnet mår bra – mår du det också.",
+  "title": "Personlig Ultraljudsanalys",
+  "subtitle": "Ladda upp eller ta ett foto av ditt ultraljud för en detaljerad och lättförståelig analys",
+  "languageSelect": "Välj ditt språk",
+  "continue": "Fortsätt",
+  "uploadTitle": "Ladda upp ditt Ultraljud",
+  "uploadButton": "Ladda upp Ultraljud",
+  "takePhotoButton": "Ta Foto",
+  "dragDropText": "Dra och släpp en ultraljudsbild här, eller klicka för att välja",
+  "steps": {
+    "language": "Språk",
+    "upload": "Ladda upp Bild",
+    "questionnaire": "Frågeformulär",
+    "analysis": "Analys"
+  },
+  "journey": {
+    "fullTerm": "Grattis! Du är fullgången",
+    "fullTermMessage": "Din bebis är fullt utvecklad och redo att träffa dig. Äventyret börjar snart!",
+    "thirdTrimester": "Tredje Trimestern",
+    "thirdTrimesterMessage": "Din bebis växer snabbt och utvecklar de sista detaljerna. Inte långt kvar nu!",
+    "secondTrimester": "Andra Trimestern",
+    "secondTrimesterMessage": "Detta är den mest bekväma tiden under graviditeten. Din bebis utvecklas vackert.",
+    "firstTrimester": "Första Trimestern",
+    "firstTrimesterMessage": "Din bebis är i de tidiga utvecklingsstadierna. Varje dag är ett mirakel!",
+    "currentWeek": "Aktuell Vecka",
+    "week": "Vecka",
+    "dueDate": "Beräknat Förlossningsdatum",
+    "weeklyGrowth": "Veckovis Tillväxt",
+    "weeksPerStudy": "veckor per studie",
+    "developmentTimeline": "Utvecklingstidslinje",
+    "milestone": "Grattis till detta vackra ögonblick!",
+    "nextCheckup": "Nästa Kontroll"
+  },
+  "dashboard": {
+    "title": "Kontrollpanel",
+    "totalAnalyses": "Totala Analyser",
+    "weeklyAnalyses": "Denna Vecka",
+    "avgConfidence": "Genomsnittlig Säkerhet",
+    "latestWeek": "Aktuell Vecka",
+    "confidenceChart": "Säkerhetsnivåer",
+    "recentAnalyses": "Senaste Analyser",
+    "lastTenAnalyses": "Senaste 10 analyser",
+    "confidence": "Säkerhetsnivå",
+    "signInMessage": "Logga in för att se din kontrollpanel och få tillgång till dina sparade analyser.",
+    "refresh": "Uppdatera"
+  },
+  "auth": {
+    "signIn": "Logga in på ditt konto",
+    "signOut": "Logga ut",
+    "email": "E-postadress",
+    "password": "Lösenord",
+    "googleSignIn": "Logga in med Google",
+    "or": "eller"
+  },
+  "history": {
+    "title": "Analyshistorik",
+    "noAnalyses": "Inga tidigare analyser",
+    "viewAll": "Visa alla",
+    "delete": "Radera analys",
+    "confirmDelete": "Är du säker på att du vill radera denna analys? Denna åtgärd kan inte ångras."
+  },
+  "questionnaire": {
+    "gestationalWeek": "Vilken graviditetsvecka är du i?",
+    "previousUltrasounds": "Är detta ditt första ultraljud eller har du haft andra?",
+    "babyGender": "Känner du till barnets kön eller vill du veta det?",
+    "symptoms": "Har du märkt några särskilda symptom eller oro?",
+    "geneticHistory": "Har du någon familjehistoria av genetiska tillstånd?",
+    "dueDate": "Vad är ditt beräknade förlossningsdatum?",
+    "additionalTests": "Har du genomgått några ytterligare tester (kombinerat test etc.)?",
+    "submit": "Fortsätt med Analys"
+  },
+  "analysis": {
+    "title": "Ultraljudsanalys",
+    "date": "Analysdatum",
+    "confidence": "Konfidensnivå",
+    "pregnancyInfo": "Graviditetsinformation",
+    "babyStatus": "🌟 Allmän Bebistillstånd",
+    "findings": "Vad Vi Ser i Ultraljudet",
+    "recommendations": "Vårdrekommendationer",
+    "disclaimer": "Denna analys är genererad av artificiell intelligens och bör användas som ett komplement till konsultation med din läkare. För en definitiv diagnos, konsultera alltid din gynekolog eller obstetriker.",
+    "downloadPDF": "Ladda ner PDF",
+    "loading": "Analyserar ditt ultraljud...",
+    "save": "Spara Analys",
+    "signInToSave": "Logga in för att spara",
+    "saveSuccess": "Analys sparad"
+  },
+  "newsletter": {
+    "subscribe": "Prenumerera",
+    "subscribed": "Prenumeration lyckades!",
+    "emailPlaceholder": "Ange din e-postadress",
+    "error": "Vi kunde inte behandla din prenumeration. Försök igen."
+  }
+}

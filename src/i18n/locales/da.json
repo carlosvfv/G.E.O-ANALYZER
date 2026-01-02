@@ -1,0 +1,94 @@
+{
+  "slogan": "Ultralyd der taler klart: hvis barnet har det godt, har du det også.",
+  "title": "Personlig Ultralydsanalyse",
+  "subtitle": "Upload eller tag et billede af din ultralyd for en detaljeret og letforståelig analyse",
+  "languageSelect": "Vælg dit sprog",
+  "continue": "Fortsæt",
+  "uploadTitle": "Upload din Ultralyd",
+  "uploadButton": "Upload Ultralyd",
+  "takePhotoButton": "Tag Billede",
+  "dragDropText": "Træk og slip en ultralydsbillede her, eller klik for at vælge",
+  "steps": {
+    "language": "Sprog",
+    "upload": "Upload Billede",
+    "questionnaire": "Spørgeskema",
+    "analysis": "Analyse"
+  },
+  "journey": {
+    "fullTerm": "Tillykke! Du er terminsfuld",
+    "fullTermMessage": "Din baby er fuldt udviklet og klar til at møde dig. Eventyret er ved at begynde!",
+    "thirdTrimester": "Tredje Trimester",
+    "thirdTrimesterMessage": "Din baby vokser hurtigt og udvikler de sidste detaljer. Ikke længe nu!",
+    "secondTrimester": "Andet Trimester",
+    "secondTrimesterMessage": "Dette er den mest behagelige tid i graviditeten. Din baby udvikler sig smukt.",
+    "firstTrimester": "Første Trimester",
+    "firstTrimesterMessage": "Din baby er i de tidlige udviklingsstadier. Hver dag er et mirakel!",
+    "currentWeek": "Nuværende Uge",
+    "week": "Uge",
+    "dueDate": "Terminsdato",
+    "weeklyGrowth": "Ugentlig Vækst",
+    "weeksPerStudy": "uger pr. undersøgelse",
+    "developmentTimeline": "Udviklingstidslinje",
+    "milestone": "Tillykke med dette smukke øjeblik!",
+    "nextCheckup": "Næste Kontrol"
+  },
+  "dashboard": {
+    "title": "Kontrolpanel",
+    "totalAnalyses": "Samlede Analyser",
+    "weeklyAnalyses": "Denne Uge",
+    "avgConfidence": "Gennemsnitlig Sikkerhed",
+    "latestWeek": "Aktuel Uge",
+    "confidenceChart": "Sikkerhedsniveauer",
+    "recentAnalyses": "Seneste Analyser",
+    "lastTenAnalyses": "Sidste 10 analyser",
+    "confidence": "Sikkerhedsniveau",
+    "signInMessage": "Log venligst ind for at se dit kontrolpanel og få adgang til dine gemte analyser.",
+    "refresh": "Opdater"
+  },
+  "auth": {
+    "signIn": "Log ind på din konto",
+    "signOut": "Log ud",
+    "email": "E-mailadresse",
+    "password": "Adgangskode",
+    "googleSignIn": "Log ind med Google",
+    "or": "eller"
+  },
+  "history": {
+    "title": "Analysehistorik",
+    "noAnalyses": "Ingen tidligere analyser",
+    "viewAll": "Se alle",
+    "delete": "Slet analyse",
+    "confirmDelete": "Er du sikker på, at du vil slette denne analyse? Denne handling kan ikke fortrydes."
+  },
+  "questionnaire": {
+    "gestationalWeek": "Hvilken graviditetsuge er du i?",
+    "previousUltrasounds": "Er dette din første ultralyd eller har du haft andre?",
+    "babyGender": "Kender du barnets køn, eller vil du gerne vide det?",
+    "symptoms": "Har du bemærket særlige symptomer eller bekymringer?",
+    "geneticHistory": "Har du nogen familiehistorie med genetiske tilstande?",
+    "dueDate": "Hvad er din forventede terminsdato?",
+    "additionalTests": "Har du fået foretaget yderligere tests (kombineret screening osv.)?",
+    "submit": "Fortsæt med Analyse"
+  },
+  "analysis": {
+    "title": "Ultralydsanalyse",
+    "date": "Analysedato",
+    "confidence": "Konfidensnivå",
+    "pregnancyInfo": "Graviditetsinformation",
+    "babyStatus": "🌟 Generel Babystatus",
+    "findings": "Hvad Vi Ser i Ultralyden",
+    "recommendations": "Anbefalinger til Pleje",
+    "disclaimer": "Denne analyse er genereret af kunstig intelligens og bør bruges som et supplement til konsultation med din læge. For en definitiv diagnose, konsulter altid din gynækolog eller obstetriker.",
+    "downloadPDF": "Download PDF",
+    "loading": "Analyserer din ultralyd...",
+    "save": "Gem Analyse",
+    "signInToSave": "Log ind for at gemme",
+    "saveSuccess": "Analyse gemt med succes"
+  },
+  "newsletter": {
+    "subscribe": "Tilmeld dig",
+    "subscribed": "Tilmelding gennemført!",
+    "emailPlaceholder": "Indtast din e-mailadresse",
+    "error": "Vi kunne ikke behandle din tilmelding. Prøv venligst igen."
+  }
+}

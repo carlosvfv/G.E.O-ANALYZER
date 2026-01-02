@@ -1,0 +1,97 @@
+{
+  "slogan": "La eco que habla fácil: si tu bebé está bien, tú también.",
+  "title": "Análisis de Ecografía Personalizado",
+  "subtitle": "Descubre el desarrollo de tu bebé con un análisis detallado y cariñoso",
+  "languageSelect": "Selecciona tu idioma",
+  "continue": "Continuar",
+  "uploadTitle": "Sube tu Ecografía",
+  "uploadButton": "Subir Ecografía",
+  "takePhotoButton": "Tomar Foto",
+  "dragDropText": "Arrastra y suelta una imagen de ecografía aquí, o haz clic para seleccionar",
+  "imagesRemaining": "imágenes restantes",
+  "steps": {
+    "language": "Idioma",
+    "upload": "Subir Imagen",
+    "questionnaire": "Cuestionario",
+    "analysis": "Análisis"
+  },
+  "journey": {
+    "fullTerm": "¡Felicidades! Estás a término",
+    "fullTermMessage": "Tu bebé está completamente desarrollado y listo para conocerte. ¡La aventura está por comenzar!",
+    "thirdTrimester": "Tercer Trimestre",
+    "thirdTrimesterMessage": "Tu bebé está creciendo rápidamente y desarrollando sus últimos detalles. ¡Ya falta poco!",
+    "secondTrimester": "Segundo Trimestre",
+    "secondTrimesterMessage": "Es el momento más cómodo del embarazo. Tu bebé está desarrollándose maravillosamente.",
+    "firstTrimester": "Primer Trimestre",
+    "firstTrimesterMessage": "Tu bebé está en sus primeras etapas de desarrollo. ¡Cada día es un milagro!",
+    "currentWeek": "Semana Actual",
+    "week": "Semana",
+    "dueDate": "Fecha Probable de Parto",
+    "weeklyGrowth": "Crecimiento Semanal",
+    "weeksPerStudy": "semanas por estudio",
+    "developmentTimeline": "Línea de Tiempo del Desarrollo",
+    "milestone": "¡Felicitaciones por este hermoso momento!",
+    "nextCheckup": "Próxima Consulta"
+  },
+  "dashboard": {
+    "title": "Panel de Control",
+    "totalAnalyses": "Total de Análisis",
+    "weeklyAnalyses": "Análisis esta Semana",
+    "avgConfidence": "Confianza Promedio",
+    "latestWeek": "Semana Actual",
+    "confidenceChart": "Niveles de Confianza",
+    "recentAnalyses": "Análisis Recientes",
+    "lastTenAnalyses": "Últimos 10 análisis",
+    "confidence": "Nivel de confianza",
+    "signInMessage": "Por favor, inicia sesión para ver tu panel de control y acceder a tus análisis guardados.",
+    "refresh": "Actualizar"
+  },
+  "auth": {
+    "signIn": "Inicia sesión en tu cuenta",
+    "signOut": "Cerrar sesión",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "googleSignIn": "Iniciar sesión con Google",
+    "or": "o"
+  },
+  "history": {
+    "title": "Historial de Análisis",
+    "noAnalyses": "No hay análisis previos",
+    "viewAll": "Ver todos",
+    "delete": "Eliminar análisis",
+    "confirmDelete": "¿Estás seguro de que deseas eliminar este análisis? Esta acción no se puede deshacer.",
+    "analysisDate": "Fecha del análisis",
+    "savedDate": "Fecha de guardado"
+  },
+  "questionnaire": {
+    "gestationalWeek": "¿En qué semana de embarazo se encuentra?",
+    "previousUltrasounds": "¿Es su primera ecografía o ha tenido otras?",
+    "babyGender": "¿Conoce el sexo del bebé o desea saberlo?",
+    "symptoms": "¿Ha notado algún síntoma o preocupación particular?",
+    "geneticHistory": "¿Tiene antecedentes familiares de alguna condición genética?",
+    "dueDate": "¿Cuál es su fecha estimada de parto?",
+    "additionalTests": "¿Ha realizado pruebas adicionales (cribado combinado, etc.)?",
+    "submit": "Continuar con el Análisis"
+  },
+  "analysis": {
+    "title": "Análisis de tu Bebé",
+    "date": "Fecha del análisis",
+    "confidence": "Nivel de Confianza",
+    "pregnancyInfo": "Información del Embarazo",
+    "babyStatus": "🌟 Estado general del bebé",
+    "findings": "Detalles de la Ecografía",
+    "recommendations": "Recomendaciones para tu Cuidado",
+    "disclaimer": "Este análisis es generado por inteligencia artificial y debe ser utilizado como complemento a la consulta con tu médico. Para un diagnóstico definitivo, siempre consulta con tu ginecólogo u obstetra de confianza.",
+    "downloadPDF": "Descargar PDF",
+    "loading": "Analizando tu ecografía...",
+    "save": "Guardar Análisis",
+    "signInToSave": "Iniciar sesión para guardar",
+    "saveSuccess": "Análisis guardado exitosamente"
+  },
+  "newsletter": {
+    "subscribe": "Suscríbete",
+    "subscribed": "¡Suscripción exitosa!",
+    "emailPlaceholder": "Ingresa tu correo electrónico",
+    "error": "No pudimos procesar tu suscripción. Por favor, inténtalo de nuevo."
+  }
+}

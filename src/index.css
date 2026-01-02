@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Nunito', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-warm-50 text-gray-800 tracking-normal min-h-screen flex flex-col;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Quicksand', sans-serif;
+    @apply font-semibold tracking-tight text-gray-900;
+  }
+
+  /* Auth UI Styles */
+  .auth-container {
+    @apply space-y-4;
+  }
+
+  .auth-button {
+    @apply w-full px-6 py-4 bg-rose-500 text-white font-semibold tracking-wide rounded-2xl shadow-lg hover:bg-rose-600 hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 !important;
+  }
+
+  .auth-input {
+    @apply w-full px-6 py-4 border-2 border-rose-100 rounded-2xl focus:border-rose-400 focus:ring-4 focus:ring-rose-100 bg-white transition-all text-base text-gray-700 !important;
+  }
+
+  .supabase-auth-ui_ui-divider {
+    @apply my-6 !important;
+  }
+
+  @media print {
+    html {
+      font-size: 9px;
+    }
+
+    body {
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+
+    .no-print {
+      display: none !important;
+    }
+
+    .page-break {
+      page-break-before: always;
+    }
+
+    .analysis-section {
+      break-inside: avoid;
+    }
+
+    .findings-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .recommendations-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+  }
+}
+
+.typography-container {
+  @apply max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8;
+}
+
+.section-title {
+  @apply text-[1.75rem] sm:text-[2rem] md:text-[2.5rem] font-light mb-6 sm:mb-8 tracking-[-0.03em] leading-[1.1];
+}
+
+.input-minimal {
+  @apply w-full px-6 py-4 border-2 border-gray-200 rounded-2xl focus:border-rose-400 focus:ring-4 focus:ring-rose-100 bg-white transition-all text-base sm:text-lg;
+}
+
+.button-minimal {
+  @apply px-8 py-3 sm:py-4 bg-white border-2 border-rose-200 text-rose-600 rounded-full hover:bg-rose-50 hover:border-rose-300 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 font-bold tracking-wide text-base sm:text-lg;
+}
+
+.button-minimal-inverse {
+  @apply px-8 py-3 sm:py-4 bg-rose-500 border-2 border-rose-500 text-white rounded-full hover:bg-rose-600 hover:border-rose-600 hover:shadow-glow hover:-translate-y-0.5 transition-all duration-300 font-bold tracking-wide text-base sm:text-lg;
+}
+
+/* Typography Classes */
+.headline-massive {
+  @apply text-[2rem] sm:text-[2.5rem] md:text-[3rem] lg:text-[3.5rem] font-light tracking-[-0.04em] leading-[0.9];
+}
+
+.subtitle-elegant {
+  @apply text-base sm:text-lg md:text-xl font-light tracking-wide text-gray-600 max-w-2xl;
+}
+
+.text-caption {
+  @apply text-sm tracking-wider uppercase text-gray-500 font-light;
+}
+
+.text-body {
+  @apply text-sm sm:text-base leading-relaxed text-gray-700 font-light;
+}
+
+.grid-layout {
+  @apply grid gap-4 sm:gap-6;
+}
+
+/* Analysis Result Styles */
+.analysis-section {
+  @apply border-b border-gray-100 py-8;
+}
+
+.analysis-title {
+  @apply flex items-center text-xl sm:text-2xl font-light tracking-tight mb-6;
+}
+
+.analysis-content {
+  @apply bg-gray-50 p-6 rounded-lg;
+}
+
+.analysis-text {
+  @apply text-sm sm:text-base text-gray-900 leading-relaxed;
+}
+
+.analysis-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 gap-6;
+}
+
+.analysis-item {
+  @apply space-y-4;
+}
+
+.analysis-label {
+  @apply text-caption mb-2;
+}
+
+.analysis-value {
+  @apply text-sm sm:text-base text-gray-900;
+}
+
+/* Print Optimizations */
+@media print {
+  .headline-massive {
+    @apply text-2xl;
+  }
+
+  .subtitle-elegant {
+    @apply text-sm;
+  }
+
+  .text-body {
+    @apply text-xs leading-normal;
+  }
+
+  .grid-layout {
+    @apply gap-3;
+  }
+
+  .typography-container {
+    @apply p-3;
+  }
+
+  .analysis-section {
+    @apply py-4;
+  }
+
+  .analysis-content {
+    @apply p-4;
+  }
+
+  .analysis-grid {
+    @apply gap-3;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+.animate-fade-in-delayed {
+  animation: fadeIn 0.8s ease-out 0.5s forwards;
+  opacity: 0;
+}
